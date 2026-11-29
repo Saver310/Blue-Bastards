@@ -229,7 +229,7 @@ class Deathshead : DoomPlayer
 {
 	Default
 	{
-		Player.CrouchSprite "MOFC";
+		Player.CrouchSprite "";
 		Player.DisplayName "$PLAYER_DEATHSHEAD";
 		Player.SoundClass "deathshead";
 		Player.ScoreIcon "FACEACE";
@@ -258,53 +258,35 @@ class Deathshead : DoomPlayer
 	States
 	{
 	Spawn:
-		MOFF A -1;
+		MOFI ABCDEF 4;
 		Loop;
 	See:
-		MOFF ABCD 4;
+		MOFW ABCDEFGH 2;
 		Loop;
 	Missile:
-		MOFF E 12;
+		MOFA DCBA 2;
 		Goto Spawn;
 	Melee:
-		MOFF F 6 BRIGHT;
+		MOFA EF 2 BRIGHT;
+		MOFA GH 2;
 		Goto Missile;
 	Pain:
-		MOFF G 4;
-		MOFF G 4 A_Pain;
+		MOFP A 3 A_Pain;
+		MOFP BC 3;
 		Goto Spawn;
 	Death:
-		MOFF H 0 A_PlayerSkinCheck("AltSkinDeath");
-	Death1:
-		MOFF H 10;
-		MOFF I 10 A_PlayerScream;
-		MOFF J 10 A_NoBlocking;
-		MOFF KLM 10;
-		MOFF N -1;
+		MOFD A 3 A_PlayerScream;
+		MOFD BCDE 3;
+		MOFD F 3 A_NoBlocking;
+		MOFD GHIJKLMN 3;
+		MOFD O -1;
 		Stop;
 	XDeath:
-		MOFF O 0 A_PlayerSkinCheck("AltSkinXDeath");
-	XDeath1:
-		MOFF O 5;
-		MOFF P 5 A_XScream;
-		MOFF Q 5 A_NoBlocking;
-		MOFF RSTUV 5;
-		MOFF W -1;
-		Stop;
-	AltSkinDeath:
-		MOFF H 6;
-		MOFF I 6 A_PlayerScream;
-		MOFF JK 6;
-		MOFF L 6 A_NoBlocking;
-		MOFF MNO 6;
-		MOFF P -1;
-		Stop;
-	AltSkinXDeath:
-		MOFF Q 5 A_PlayerScream;
-		MOFF R 0 A_NoBlocking;
-		MOFF R 5 A_SkullPop;
-		MOFF STUVWX 5;
-		MOFF Y -1;
+		MOFP D 5 A_XScream;
+		MOFP E 5;
+		MOFP F 5 A_NoBlocking;
+		MOFP GHIJK 5;
+		MOFP L -1;
 		Stop;
 	}
 }
