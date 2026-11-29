@@ -267,7 +267,8 @@ class Deathshead : DoomPlayer
 		MOFA DCBA 2;
 		Goto Spawn;
 	Melee:
-		MOFF F 6 BRIGHT;
+		MOFA EF 2 BRIGHT;
+		MOFA GH 2;
 		Goto Missile;
 	Pain:
 		MOFF G 4;
