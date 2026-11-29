@@ -275,13 +275,11 @@ class Deathshead : DoomPlayer
 		MOFF G 4 A_Pain;
 		Goto Spawn;
 	Death:
-		MOFF H 0 A_PlayerSkinCheck("AltSkinDeath");
-	Death1:
-		MOFF H 10;
-		MOFF I 10 A_PlayerScream;
-		MOFF J 10 A_NoBlocking;
-		MOFF KLM 10;
-		MOFF N -1;
+		MOFD A 3 A_PlayerScream;
+		MOFD BCDE 3;
+		MOFD F 3 A_NoBlocking;
+		MOFD GHIJKLMN 3;
+		MOFD O -1;
 		Stop;
 	XDeath:
 		MOFF O 0 A_PlayerSkinCheck("AltSkinXDeath");
