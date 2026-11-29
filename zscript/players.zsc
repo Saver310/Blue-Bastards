@@ -264,7 +264,7 @@ class Deathshead : DoomPlayer
 		MOFW ABCDEFGH 2;
 		Loop;
 	Missile:
-		MOFF E 12;
+		MOFA DCBA 2;
 		Goto Spawn;
 	Melee:
 		MOFF F 6 BRIGHT;
