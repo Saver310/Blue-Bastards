@@ -282,11 +282,11 @@ class Deathshead : DoomPlayer
 		MOFD O -1;
 		Stop;
 	XDeath:
-		MOFF O 5;
-		MOFF P 5 A_XScream;
-		MOFF Q 5 A_NoBlocking;
-		MOFF RSTUV 5;
-		MOFF W -1;
+		MOFP D 5 A_XScream;
+		MOFP E 5;
+		MOFP F 5 A_NoBlocking;
+		MOFP GHIJK 5;
+		MOFP L -1;
 		Stop;
 	}
 }
