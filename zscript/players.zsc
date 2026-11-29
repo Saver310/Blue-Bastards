@@ -271,8 +271,8 @@ class Deathshead : DoomPlayer
 		MOFA GH 2;
 		Goto Missile;
 	Pain:
-		MOFF G 4;
-		MOFF G 4 A_Pain;
+		MOFP A 3 A_Pain;
+		MOFP BC 3;
 		Goto Spawn;
 	Death:
 		MOFD A 3 A_PlayerScream;
@@ -282,28 +282,11 @@ class Deathshead : DoomPlayer
 		MOFD O -1;
 		Stop;
 	XDeath:
-		MOFF O 0 A_PlayerSkinCheck("AltSkinXDeath");
-	XDeath1:
 		MOFF O 5;
 		MOFF P 5 A_XScream;
 		MOFF Q 5 A_NoBlocking;
 		MOFF RSTUV 5;
 		MOFF W -1;
-		Stop;
-	AltSkinDeath:
-		MOFF H 6;
-		MOFF I 6 A_PlayerScream;
-		MOFF JK 6;
-		MOFF L 6 A_NoBlocking;
-		MOFF MNO 6;
-		MOFF P -1;
-		Stop;
-	AltSkinXDeath:
-		MOFF Q 5 A_PlayerScream;
-		MOFF R 0 A_NoBlocking;
-		MOFF R 5 A_SkullPop;
-		MOFF STUVWX 5;
-		MOFF Y -1;
 		Stop;
 	}
 }
