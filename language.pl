@@ -77,7 +77,7 @@ CREDITS_END = "Żaden dinozaur ani ćma nie została skrzywdzona podczas tworzen
 
 LORE_CHARACTERS = "Niebiescy Gówniarze";
 LORE_ACE = "As Trupiogłowy, Barman Ćma";
-LORE_ACE_1 = "Młoda (w. 24), niebieska ćma polak.";
+LORE_ACE_1 = "Młoda (w. 24), niebieska ćma Polak.";
 LORE_ACE_2 = "Bardzo lubi whisky i Dr. Gibb.";
 LORE_ACE_3 = "Po najebaniu się i graniu gier RTS w swoim domu";
 LORE_ACE_4 = "As miał bardzo duży kłopot;";
