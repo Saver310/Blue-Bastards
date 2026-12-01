@@ -1,8 +1,14 @@
-texture bbt00001
-pic 1 tics 6
-pic 2 tics 6
-pic 3 tics 6
-pic 2 tics 6
+texture bbt1
+pic 1 tics 3
+pic 2 tics 3
+pic 3 tics 3
+pic 4 tics 3
+pic 5 tics 3
+pic 6 tics 3
+pic 5 tics 3
+pic 4 tics 3
+pic 3 tics 3
+pic 2 tics 3
 
 texture FIRESK00
 pic 1 tics 2
