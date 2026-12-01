@@ -5,7 +5,7 @@ class BlueBastards_StatusScreen : DoomStatusScreen
 	void draw_the_doods(void)
 	{
 		// Hackiest piece of shit code you'll ever see.
-		TextureID animated_bg = TexMan.CheckForTexture("bbt00001", TexMan.Type_MiscPatch);
+		TextureID animated_bg = TexMan.CheckForTexture("bbt1", TexMan.Type_MiscPatch);
 		Vector2 texture_size = TexMan.GetScaledSize(animated_bg);
 
 		// Magic number aah.
