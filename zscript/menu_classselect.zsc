@@ -1,0 +1,60 @@
+class BlueBastardSelectionMenu : GenericMenu
+{
+	
+	override void Init(Menu parent)
+	{
+		Super.Init(parent);
+	}
+	override void Drawer()
+	{
+		super.Drawer();
+		
+		TextureID portrait_active = TexMan.CheckForTexture("graphics/portrait_frame_active.png", TexMan.Type_MiscPatch);
+		TextureID portrait = TexMan.CheckForTexture("graphics/portrait_frame.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(portrait_active, true, 0, 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 108, 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 216, 24, DTA_320x200, true);
+		
+		TextureID animated_bg = TexMan.CheckForTexture("PRT_BG00", TexMan.Type_MiscPatch);
+		screen.DrawTexture(animated_bg, true, 4, 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 112, 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 220, 28, DTA_320x200, true);
+		
+		TextureID classpicture;
+		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
+		classpicture = TexMan.CheckForTexture("graphics/PRT_ACE.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
+		classpicture = TexMan.CheckForTexture("graphics/PRT_SPOT.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(classpicture, true, 112, 28, DTA_320x200, true);
+		screen.DrawText ("DBIGFONT", Font.CR_SAPPHIRE, 19, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
+	}
+	override bool MenuEvent (int mkey, bool fromcontroller)
+	{
+		switch (mkey)
+		{
+			case MKEY_Up:
+				MenuSound("menu/invalid");
+				return true;
+
+			case MKEY_Down:
+				MenuSound("menu/invalid");
+				return true;
+				
+			case MKEY_Left:
+				MenuSound("menu/cursor");
+				return true;
+
+			case MKEY_Right:
+				MenuSound("menu/cursor");
+				return true;
+
+			case MKEY_Enter:
+				MenuSound("menu/choose");
+				SetMenu("EpisodeMenu", -1);
+				return true;
+
+			default:
+				return Super.MenuEvent(mkey, fromcontroller);
+		}
+	}
+}	
