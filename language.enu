@@ -44,6 +44,7 @@ MNU_DAMAGE_RED_TINT = "Red Tint for Damage";
 MNU_DAMAGE_RED_TINT_DESC = "Tints the screen red instead of green when you get damaged as Ace.";
 MNU_DAMAGE_RED_TINT_DESC2 = ''"it's confusing and unreadable"'';
 
+// Character Select Menu
 PLAYER_SPOT = "Spot the Dino";
 PLAYER_ACE = "Ace Deathshead";
 PLAYER_RANDOM = "Mystery Bastard";
@@ -62,6 +63,7 @@ DESC_LIVER = "Liver";
 DESC_NO = "No";
 DESC_MAYBE = "Maybe";
 
+// Skill Menu
 SKILL_BLOODRED = "Bloodred";
 BLOODRED_SURE = "Every weapon is WAY more powerful\n"
 "and you take 50% less damage.\n"
@@ -77,21 +79,7 @@ DARK_BLUE_SURE = "You're going to regret picking this color.\n"
 "\n"
 "Are you sureeeee you want to do this?\n";
 
-CREDIT_HEADER = "Credit Where It's Due";
-CREDITS_ALMOST_EVERYTHING = "Nearly Everything";
-CREDITS_REDEAD = "Contributor, Code Cleanup, Initial Feedback";
-CREDITS_ICARUS = "Mod Roundup";
-CREDITS_WEAPON_MODELS = "Weapon Models";
-CREDITS_WEAPON_SPRITES = "Weapon Sprites";
-CREDITS_WEAPON_SOUNDS = "Weapon Sounds";
-CREDITS_MENU_SOUNDS = "Menu Sounds";
-CREDITS_MENU_FONT = "Menu Font";
-CREDITS_MENU_MUSIC = "Menu Music";
-CREDITS_INTERMISSION_MUSIC = "Intermission Music";
-CREDITS_GORE_SOUNDS = "Gore Sounds";
-CREDITS_MISC_SOUNDS = "Misc. Sounds";
-CREDITS_END = "No dino or moth was harmed during the making of this mod.";
-
+// Lore Menu
 LORE_CHARACTERS = "The Blue Bastards";
 LORE_ACE = "Ace Deathshead the Moth Bartender";
 LORE_ACE_1 = "Young (aged 24), blue Polish moth bartender.";
@@ -123,6 +111,34 @@ LORE_13 = "In the hallway Deathshead rips the demon’s spine off and stares at 
 LORE_14 = "Spot: Please don’t hurt me! I beg of you!";
 LORE_15 = "Deathshead: Urghhh... Give me a fucken' drink...";
 
+// Credits
+CREDIT_HEADER = "Credit Where It's Due";
+CREDITS_ALMOST_EVERYTHING = "Nearly Everything";
+CREDITS_REDEAD = "Contributor, Code Cleanup, Initial Feedback";
+CREDITS_ICARUS = "Mod Roundup";
+CREDITS_WEAPON_MODELS = "Weapon Models";
+CREDITS_WEAPON_SPRITES = "Weapon Sprites";
+CREDITS_WEAPON_SOUNDS = "Weapon Sounds";
+CREDITS_MENU_SOUNDS = "Menu Sounds";
+CREDITS_MENU_FONT = "Menu Font";
+CREDITS_MENU_MUSIC = "Menu Music";
+CREDITS_INTERMISSION_MUSIC = "Intermission Music";
+CREDITS_GORE_SOUNDS = "Gore Sounds";
+CREDITS_MISC_SOUNDS = "Misc. Sounds";
+CREDITS_END = "No dino or moth was harmed during the making of this mod.";
+
+// Quit Messages
+QUITMSG1 = "Nessie is still out there... waiting...";
+QUITMSG2 = "Giving up already?";
+QUITMSG3 = "That six pack of Dr. Gibb ain't gonna find itself.";
+
+// Keybinds
+KICKYDICKY = "Kick";
+TAUNT = "Taunt";
+FLIPOFF = "Flip Off";
+
+
+// Items
 GOTDRGIBB = "Picked up a Dr. Gibb can.";
 GOTWHISKEY = "Picked up a whiskey.";
 GOTGLASSDRGIBB = "Picked up a glass of Dr. Gibb.";
@@ -137,6 +153,15 @@ GOTHALFBURGER = "Ate the last half of a burger.";
 
 GOTCHICKEN_LOW = "Shoved a wholeass chicken down your throat like there's no tomorrow.";
 
+ACE_TRANSFORM_TIP = "Press %s to transform into the Mothman.";
+ACE_TRANSFORM_INIT = "You start feeling the inner rage of your ancestors...";
+ACE_TRANSFORM_WORN = "Your Mothman powers are wearing off";
+
+SPOT_TRANSFORM_TIP = "Press %s to transform into a dragon.";
+SPOT_TRANSFORM_INIT = "You feel like your heart is about to blow. \n You feel a very deep hatred towards anything that lives.";
+SPOT_TRANSFORM_WORN = "Your dragon powers are wearing off";
+
+// Weapons
 GOTSLOT1 = "Chainsaw! (Slot 1)";
 GOTSLOT2 = "Pistol! (Slot 2)";
 GOTSLOT3 = "Shotgun! (Slot 3)";
@@ -145,10 +170,6 @@ GOTSLOT4 = "Heavy Machine Gun! (Slot 4)";
 GOTSLOT5 = "Rocket Launcher! (Slot 5)";
 GOTSLOT6 = "Laser Gun! (Slot 6)";
 GOTSLOT7 = "What the !@#%* is this! (Slot 7)";
-
-QUITMSG1 = "Nessie is still out there... waiting...";
-QUITMSG2 = "Giving up already?";
-QUITMSG3 = "That six pack of Dr. Gibb ain't gonna find itself.";
 
 ACE_CHAINSAW = "''The Great Communicator''";
 ACE_FISTS = "Drunkard's Fists";
@@ -163,10 +184,6 @@ ACE_ROCKET = "Missile Launcher Mark W4N6";
 ACE_PLASMA = "Heavy Plasma Cannon";
 ACE_BFG = "BFG-Nine-Kay Plus-Plus";
 
-ACE_TRANSFORM_TIP = "Press %s to transform into the Mothman.";
-ACE_TRANSFORM_INIT = "You start feeling the inner rage of your ancestors...";
-ACE_TRANSFORM_WORN = "Your Mothman powers are wearing off";
-
 SPOT_CHAINSAW = "Chainsaw";
 SPOT_MALLET = "Comically Sized Mallet";
 SPOT_REV = ".600 Nitro Express Revolver";
@@ -178,14 +195,6 @@ SPOT_NAVAL = "''Portable'' Naval Gun";
 SPOT_M249 = "M249";
 SPOT_LASER = "Laser Gun";
 SPOT_MOFFOBLI = "''Moff Obliterator'' Mark M07H";
-
-SPOT_TRANSFORM_TIP = "Press %s to transform into a dragon.";
-SPOT_TRANSFORM_INIT = "You feel like your heart is about to blow. \n You feel a very deep hatred towards anything that lives.";
-SPOT_TRANSFORM_WORN = "Your dragon powers are wearing off";
-
-KICKYDICKY = "Kick";
-TAUNT = "Taunt";
-FLIPOFF = "Flip Off";
 
 //Obituaries - Spot
 SPOT_KILL_CHAINSAW = "%k thought %o was a tree.";
@@ -199,12 +208,10 @@ SPOT_KILL_NAVAL = "%k ripped out a... ship weapon to kill %o, ain't that overkil
 SPOT_KILL_M249 = "%o was turned into swiss cheese %k's M249";
 SPOT_KILL_LASER = "%o's brain got melted inside out thanks to %k's laser";
 SPOT_KILL_MOFFOBLI = "%o has meet %k's nuke personally.";
-
 SPOT_KILL_NAPALM = "%o became %k's barbecue party.";
 SPOT_KILL_NUKEFIRE = "%k completely vaporized %o out of existance.";
 
 //Obituaries - Ace
-
 OB_ACE_PISTOL = "%o was shot down by %k's SIG. Happy trails, %o.";
 OB_ACE_MAC10 = "%o was perforated by %k's MAC-10.";
 OB_ACE_SG550 = "%o was sniped by %k's SG 550.";
@@ -221,8 +228,7 @@ OB_ACE_SAWNOFFS = "%o was torn apart by %k's dual sawn offs.";
 OB_ACE_MOTHMAN = "%o was burnt to a crisp by %k's Mothman powers.";
 OB_ACE_MOTHMAN_MELEE = "%o was slashed apart by %k's Mothman powers.";
 
-// Cheaty Cheaties
-
+// Filthy Cheater
 STSTR_KFAADDED = "\c[Sapphire]Very Happy Ammo Added!\n\c[Red](Admit it pal, I know you just wanna go on a powertrip)";
 STSTR_FAADDED = "\c[Sapphire]Ammo (no keys) Added\n\c[Red](Not even the full package?)";
 STSTR_DQDON = "\c[Sapphire]Degreelessness Mode: ON\n\c[Red](Yeah, I know you're struggling on that slaughtermap)";

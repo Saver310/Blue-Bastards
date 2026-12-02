@@ -42,6 +42,7 @@ MNU_PISTOLS_AKIMBO_ALT = "Alternatywne Zachowanie Podwójnych Broni";
 MNU_PISTOLS_AKIMBO_ALT_DESC = "Pozwala na korzystanie z klawisza strzału aby strzelać z lewej";
 MNU_PISTOLS_AKIMBO_ALT_DESC2 = "broni i alternatywnego strzału aby strzelać z prawej.";
 
+// Menu Wyboru Postaci
 PLAYER_SPOT = "Dinuś Spot";
 PLAYER_ACE = "As Trupiogłowy";
 PLAYER_DEATHSHEAD = "Trupiogłowy";
@@ -61,6 +62,7 @@ DESC_LIVER = "Wątroba";
 DESC_NO = "Nie";
 DESC_MAYBE = "Chyba";
 
+// Menu Wyboru Trudności
 SKILL_BLOODRED = "Krwistoczerwony";
 BLOODRED_SURE = "Każda broń jest o wiele bardziej mocniejsza\n"
 "i obrażenia od potworów są zredukowane o 50%.\n"
@@ -76,21 +78,7 @@ DARK_BLUE_SURE = "Będziesz żałował wyboru tego koloru.\n"
 "\n"
 "Czy jesteś pewien?\n";
 
-CREDIT_HEADER = "Podziękowania, gdzie się należą";
-CREDITS_ALMOST_EVERYTHING = "Prawie Wszystko";
-CREDITS_REDEAD = "Kontrybutor, Poprawki Kodu i Pierwsze Opinie";
-CREDITS_ICARUS = "Recenzja Moda";
-CREDITS_WEAPON_MODELS = "Modele Broni";
-CREDITS_WEAPON_SPRITES = "Sprity Broni";
-CREDITS_WEAPON_SOUNDS = "Dźwięki Broni";
-CREDITS_MENU_SOUNDS = "Dźwięki Menu";
-CREDITS_MENU_FONT = "Czcionka Menu";
-CREDITS_MENU_MUSIC = "Muzyka Menu";
-CREDITS_INTERMISSION_MUSIC = "Muzyka Ekranu Końcowego";
-CREDITS_GORE_SOUNDS = "Dźwięki Krwii";
-CREDITS_MISC_SOUNDS = "Inne Dźwięki";
-CREDITS_END = "Żaden dinozaur ani ćma nie została skrzywdzona podczas tworzenia tego moda.";
-
+// Fabuła
 LORE_CHARACTERS = "Niebiescy Gówniarze";
 LORE_ACE = "As Trupiogłowy, Barman Ćma";
 LORE_ACE_1 = "Młoda (w. 24), niebieska ćma Polak.";
@@ -122,6 +110,23 @@ LORE_13 = "W korytarzu Trupiogłowy rozrywa głowę demona, a potem patrzy na Sp
 LORE_14 = "Spot: Proszę, nie krzywdź mnie!";
 LORE_15 = "Deathshead: Uchhh... Daj mi kurwa drinka...";
 
+// Podziękowania
+CREDIT_HEADER = "Podziękowania, gdzie się należą";
+CREDITS_ALMOST_EVERYTHING = "Prawie Wszystko";
+CREDITS_REDEAD = "Kontrybutor, Poprawki Kodu i Pierwsze Opinie";
+CREDITS_ICARUS = "Recenzja Moda";
+CREDITS_WEAPON_MODELS = "Modele Broni";
+CREDITS_WEAPON_SPRITES = "Sprity Broni";
+CREDITS_WEAPON_SOUNDS = "Dźwięki Broni";
+CREDITS_MENU_SOUNDS = "Dźwięki Menu";
+CREDITS_MENU_FONT = "Czcionka Menu";
+CREDITS_MENU_MUSIC = "Muzyka Menu";
+CREDITS_INTERMISSION_MUSIC = "Muzyka Ekranu Końcowego";
+CREDITS_GORE_SOUNDS = "Dźwięki Krwii";
+CREDITS_MISC_SOUNDS = "Inne Dźwięki";
+CREDITS_END = "Żaden dinozaur ani ćma nie została skrzywdzona podczas tworzenia tego moda.";
+
+// Przedmioty
 GOTDRGIBB = "Podniesiono puszkę Dr. Gibb.";
 GOTWHISKEY = "Podniesiono butelkę whisky.";
 GOTGLASSDRGIBB = "Podniesiono szklankę Dr. Gibb.";
@@ -136,6 +141,15 @@ GOTHALFBURGER = "Zjedzono ostatnią połowę burgera.";
 
 GOTCHICKEN_LOW = "Wepchano kuraczka w gardło jak by jutra nie było.";
 
+ACE_TRANSFORM_TIP = "Wciśnij %s, aby się przekształcić w Mothmana.";
+ACE_TRANSFORM_INIT = "Czujesz wewnętrzną złość twych przodków...";
+ACE_TRANSFORM_WORN = "Moce Mothmana zanikają";
+
+SPOT_TRANSFORM_TIP = "Wciśnij %s, aby się przekształcić w smoka.";
+SPOT_TRANSFORM_INIT = "Czujesz, że Twoje serce zaraz ci wysadzi.\n Czujesz bardzo głęboką nienawiść do wszystkiego, co żyje.";
+SPOT_TRANSFORM_WORN = "Moce smoka zanikają";
+
+// Bronie
 GOTSLOT1 = "Piła Łańcuchowa! (Slot 1)";
 GOTSLOT2 = "Pistolet! (Slot 2)";
 GOTSLOT3 = "Strzelba! (Slot 3)";
@@ -162,10 +176,6 @@ ACE_ROCKET = "Wyrzutnia Rakiet Mark. W4N6";
 ACE_PLASMA = "Ciężkie Działo Plazmowe";
 ACE_BFG = "BFG-Dziewięć-Ka Plus-Plus";
 
-ACE_TRANSFORM_TIP = "Wciśnij %s, aby się przekształcić w Mothmana.";
-ACE_TRANSFORM_INIT = "Czujesz wewnętrzną złość twych przodków...";
-ACE_TRANSFORM_WORN = "Moce Mothmana zanikają";
-
 SPOT_CHAINSAW = "Piła Łańcuchowa";
 SPOT_MALLET = "Komicznie Wielki Młot";
 SPOT_REV = "Rewolwer Nitro Express .600";
@@ -178,16 +188,13 @@ SPOT_LASER = "Karabin Laserowy";
 SPOT_MOFFOBLI = "''Ćma Obliterator'' Mark. CM4";
 SPOT_M249 = "M249";
 
-SPOT_TRANSFORM_TIP = "Wciśnij %s, aby się przekształcić w smoka.";
-SPOT_TRANSFORM_INIT = "Czujesz, że Twoje serce zaraz ci wysadzi.\n Czujesz bardzo głęboką nienawiść do wszystkiego, co żyje.";
-SPOT_TRANSFORM_WORN = "Moce smoka zanikają";
-
+// Klawisze
 KICKYDICKY = "Kop";
 TAUNT = "Drwina";
 FLIPOFF = "Pokazanie Faka";
 
-//TODO: Make them a bit more catchier.
-//Obituaries - Spot
+// TODO: Make them a bit more catchier.
+// Obituaries - Spot
 SPOT_KILL_CHAINSAW = "%k myślał@[ao_pl], że %o był@[ao_pl] drzewem.";
 SPOT_KILL_MALLET = "%o został@[ao_pl] zbonkowan@[adj_pl] przez %k";
 SPOT_KILL_REV = "%o miał wystrzelon@[adj_pl] mózg przez rewolwer ekspresowy .600 %k.";
@@ -203,7 +210,7 @@ SPOT_KILL_MOFFOBLI = "%o osobiście spotkał@[ao_pl] rakiete nuklearną %k.";
 SPOT_KILL_NAPALM = "%o stał@[ao_pl] się imprezą grillową %k.";
 SPOT_KILL_NUKEFIRE = "%k całkowicie wyparował@[ao_pl] %o i przestał@[ao_pl] istnieć.";
 
-//Obituaries - Ace
+// Obituaries - Ace
 
 OB_ACE_PISTOL = "%o został@[ao_pl] postrzelon@[adj_pl] przez SIG %k.";
 OB_ACE_MAC10 = "%o został@[ao_pl] podziurawion@[adj_pl] przez MAC-10 %k.";
@@ -221,7 +228,7 @@ OB_ACE_SAWNOFFS = "%o został@[ao_pl] rozerwan@[adj_pl] przez dubeltówki %k.";
 OB_ACE_MOTHMAN = "%o został@[ao_pl] spalon@[adj_pl] żywcem przez moce Mothmana %k.";
 OB_ACE_MOTHMAN_MELEE = "%o został@[ao_pl] rozciachan@[adj_pl] przez moce Mothmana %k.";
 
-//Czitujesz!!!!
+// Czitujesz!!!!
 
 STSTR_KFAADDED = "\c[Sapphire]Bardzo szczęśliwa amunicja dodana!\n\c[Red](Przyznaj się, wiem że chcesz po prostu popełnić rozpierdol)";
 STSTR_FAADDED = "\c[Sapphire]Amunicja (bez kluczy) dodana\n\c[Red](Nawet nie pełny pakiet?)";
