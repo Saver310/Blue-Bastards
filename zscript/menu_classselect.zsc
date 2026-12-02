@@ -7,7 +7,18 @@ class BlueBastardSelectionMenu : GenericMenu
 		"$PLAYER_SPOT",
 		"$PLAYER_RANDOM"
 	};
-	
+	static const String BlueBastardDesc[] =
+	{
+		"$PLAYER_ACE_DESC",
+		"$PLAYER_SPOT_DESC",
+		"$PLAYER_RANDOM_DESC"
+	};
+	static const String BlueBastardDesc2[] =
+	{
+		"$PLAYER_ACE_DESC2",
+		"$PLAYER_SPOT_DESC2",
+		"$PLAYER_RANDOM_DESC2"
+	};
 	override void Drawer()
 	{
 		super.Drawer();
@@ -33,11 +44,16 @@ class BlueBastardSelectionMenu : GenericMenu
 		screen.DrawTexture(classpicture, true, 220, 28, DTA_320x200, true);
 		
 		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(namebox, true, 4, 133, DTA_320x200, true);
+		screen.DrawTexture(namebox, true, 4, 130, DTA_320x200, true);
 		
 		Font fnt = "BIGFONT";
 		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize("$MNU_CHOOSECLASS"))/2, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
-		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize(BlueBastardName[character]))/2, 139, BlueBastardName[character], DTA_320x200, true);
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize(BlueBastardName[character]))/2, 136, BlueBastardName[character], DTA_320x200, true);
+		//screen.DrawText (Smallfont, Font.CR_SAPPHIRE, 160-Smallfont.StringWidth(StringTable.Localize(BlueBastardDesc[character]))/2, 152, BlueBastardDesc[character], DTA_320x200, true);
+		
+		Font fnt_desc = "CHARDESC";
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character]))/2, 154, BlueBastardDesc[character], DTA_320x200, true);
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc2[character]))/2, 161, BlueBastardDesc2[character], DTA_320x200, true);
 	}
 	override bool MenuEvent (int mkey, bool fromcontroller)
 	{

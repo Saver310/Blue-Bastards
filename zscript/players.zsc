@@ -230,7 +230,7 @@ class Deathshead : DoomPlayer
 	Default
 	{
 		Player.CrouchSprite "";
-		Player.DisplayName "$PLAYER_DEATHSHEAD";
+		Player.DisplayName "$PLAYER_ACE";
 		Player.SoundClass "deathshead";
 		Player.ScoreIcon "FACEACE";
 		Player.Face "MOF";
