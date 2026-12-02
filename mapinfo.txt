@@ -3,7 +3,7 @@ GameInfo
 	CursorPic = "graphics/cursor.png"
 	DrawReadThis = False
 	ForceTextInMenus = True
-	PlayerClasses = "Spot", "Deathshead"
+	PlayerClasses = "Deathshead", "Spot"
 	MenuFontColor_Title = "Sapphire"
 	MenuFontColor_Label = "Sapphire"
 	MenuFontColor_Value = "Sapphire"

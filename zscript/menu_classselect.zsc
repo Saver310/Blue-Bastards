@@ -1,6 +1,6 @@
 class BlueBastardSelectionMenu : GenericMenu
 {
-	
+	int character;
 	override void Init(Menu parent)
 	{
 		Super.Init(parent);
@@ -11,9 +11,10 @@ class BlueBastardSelectionMenu : GenericMenu
 		
 		TextureID portrait_active = TexMan.CheckForTexture("graphics/portrait_frame_active.png", TexMan.Type_MiscPatch);
 		TextureID portrait = TexMan.CheckForTexture("graphics/portrait_frame.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(portrait_active, true, 0, 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 0, 24, DTA_320x200, true);
 		screen.DrawTexture(portrait, true, 108, 24, DTA_320x200, true);
 		screen.DrawTexture(portrait, true, 216, 24, DTA_320x200, true);
+		screen.DrawTexture(portrait_active, true, character*108, 24, DTA_320x200, true);
 		
 		TextureID animated_bg = TexMan.CheckForTexture("PRT_BG00", TexMan.Type_MiscPatch);
 		screen.DrawTexture(animated_bg, true, 4, 28, DTA_320x200, true);
@@ -25,6 +26,8 @@ class BlueBastardSelectionMenu : GenericMenu
 		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_SPOT.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(classpicture, true, 112, 28, DTA_320x200, true);
+		classpicture = TexMan.CheckForTexture("graphics/PRT_RANDOM.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(classpicture, true, 220, 28, DTA_320x200, true);
 		
 		Font fnt = "BIGFONT";
 		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize("$MNU_CHOOSECLASS"))/2, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
@@ -42,16 +45,29 @@ class BlueBastardSelectionMenu : GenericMenu
 				return true;
 				
 			case MKEY_Left:
-				MenuSound("menu/cursor");
+				if (character > 0) {
+					character--;
+					MenuSound("menu/cursor");
+				}
+				else {
+					MenuSound("menu/invalid");
+				}
 				return true;
 
 			case MKEY_Right:
-				MenuSound("menu/cursor");
+				if (character < 2) {
+					character++;
+					MenuSound("menu/cursor");
+				}
+				else {
+					MenuSound("menu/invalid");
+				}
 				return true;
 
 			case MKEY_Enter:
 				MenuSound("menu/choose");
-				SetMenu("EpisodeMenu", -1);
+				if (character == 2) SetMenu("EpisodeMenu", -1);
+				else SetMenu("EpisodeMenu", character);
 				return true;
 
 			default:
