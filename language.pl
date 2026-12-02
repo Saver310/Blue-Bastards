@@ -42,10 +42,24 @@ MNU_PISTOLS_AKIMBO_ALT = "Alternatywne Zachowanie Podwójnych Broni";
 MNU_PISTOLS_AKIMBO_ALT_DESC = "Pozwala na korzystanie z klawisza strzału aby strzelać z lewej";
 MNU_PISTOLS_AKIMBO_ALT_DESC2 = "broni i alternatywnego strzału aby strzelać z prawej.";
 
-// PLAYER_SPOT = "Spot"; może jesli znajde coś bo brzmi pobodnie uroczo po polsku
+PLAYER_SPOT = "Dinuś Spot";
 PLAYER_ACE = "As Trupiogłowy";
 PLAYER_DEATHSHEAD = "Trupiogłowy";
 PLAYER_RANDOM = "Tajemniczy Gówniarz";
+
+PLAYER_SPOT_DESC = "Uroczy dinuś, który się wkurwił.";
+PLAYER_SPOT_DESC2 = "Wielkie giwery to jego specjalizacja.";
+PLAYER_ACE_DESC = "Ulubiony barman ćma Polak każdego. ";
+PLAYER_ACE_DESC2 = "Lubi szybkie bronie, z mocnymi wyjątkami";
+PLAYER_RANDOM_DESC = "Czujesz się szczęśliwy?";
+PLAYER_RANDOM_DESC2 = "Idealna postać dla niezdecydowanych.";
+
+DESC_HEALTH = "Zdrowie";
+DESC_SPEED = "Prędkość";
+DESC_ALCOHOLISM = "Alkoholizm";
+DESC_LIVER = "Wątroba";
+DESC_NO = "Nie";
+DESC_MAYBE = "Chyba";
 
 SKILL_BLOODRED = "Krwistoczerwony";
 BLOODRED_SURE = "Każda broń jest o wiele bardziej mocniejsza\n"

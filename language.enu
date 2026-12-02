@@ -59,6 +59,8 @@ DESC_HEALTH = "Base Health";
 DESC_SPEED = "Speed";
 DESC_ALCOHOLISM = "Alcoholism";
 DESC_LIVER = "Liver";
+DESC_NO = "No";
+DESC_MAYBE = "Maybe";
 
 SKILL_BLOODRED = "Bloodred";
 BLOODRED_SURE = "Every weapon is WAY more powerful\n"
