@@ -19,6 +19,21 @@ class BlueBastardSelectionMenu : GenericMenu
 		"$PLAYER_SPOT_DESC2",
 		"$PLAYER_RANDOM_DESC2"
 	};
+	static const String BlueBastardStats[] =
+	{
+		"100%",
+		"100%",
+		"200%",
+		"No",
+		"125%",
+		"90%",
+		"100%",
+		"Maybe",
+		"???%",
+		"???%",
+		"???%",
+		"???"
+	};
 	override void Drawer()
 	{
 		super.Drawer();
@@ -46,10 +61,6 @@ class BlueBastardSelectionMenu : GenericMenu
 		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(namebox, true, 4, 130, DTA_320x200, true);
 		
-		Font fnt = "BIGFONT";
-		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize("$MNU_CHOOSECLASS"))/2, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
-		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize(BlueBastardName[character]))/2, 136, BlueBastardName[character], DTA_320x200, true);
-		//screen.DrawText (Smallfont, Font.CR_SAPPHIRE, 160-Smallfont.StringWidth(StringTable.Localize(BlueBastardDesc[character]))/2, 152, BlueBastardDesc[character], DTA_320x200, true);
 		
 		Font fnt_desc = "CHARDESC";
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character]))/2, 154, BlueBastardDesc[character], DTA_320x200, true);
@@ -59,6 +70,15 @@ class BlueBastardSelectionMenu : GenericMenu
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_SPEED"))/2-38, 174, "$DESC_SPEED", DTA_320x200, true);
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_ALCOHOLISM"))/2+38, 174, "$DESC_ALCOHOLISM", DTA_320x200, true);
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_LIVER"))/2+114, 174, "$DESC_LIVER", DTA_320x200, true);
+		
+		Font fnt = "BIGFONT";
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize("$MNU_CHOOSECLASS"))/2, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize(BlueBastardName[character]))/2, 136, BlueBastardName[character], DTA_320x200, true);
+		
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(BlueBastardStats[character*4])/2-114, 182, BlueBastardStats[character*4], DTA_320x200, true);
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(BlueBastardStats[character*4+1])/2-38, 182, BlueBastardStats[character*4+1], DTA_320x200, true);
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(BlueBastardStats[character*4+2])/2+38, 182, BlueBastardStats[character*4+2], DTA_320x200, true);
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(BlueBastardStats[character*4+3])/2+114, 182, BlueBastardStats[character*4+3], DTA_320x200, true);
 	}
 	override bool MenuEvent (int mkey, bool fromcontroller)
 	{
