@@ -43,7 +43,9 @@ MNU_PISTOLS_AKIMBO_ALT_DESC = "Pozwala na korzystanie z klawisza strzału aby st
 MNU_PISTOLS_AKIMBO_ALT_DESC2 = "broni i alternatywnego strzału aby strzelać z prawej.";
 
 // PLAYER_SPOT = "Spot"; może jesli znajde coś bo brzmi pobodnie uroczo po polsku
+PLAYER_ACE = "As Trupiogłowy";
 PLAYER_DEATHSHEAD = "Trupiogłowy";
+PLAYER_RANDOM = "Tajemniczy Gówniarz";
 
 SKILL_BLOODRED = "Krwistoczerwony";
 BLOODRED_SURE = "Każda broń jest o wiele bardziej mocniejsza\n"

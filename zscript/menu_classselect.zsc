@@ -1,6 +1,13 @@
 class BlueBastardSelectionMenu : GenericMenu
 {
 	int character;
+	static const String BlueBastardName[] =
+	{
+		"$PLAYER_ACE",
+		"$PLAYER_SPOT",
+		"$PLAYER_RANDOM"
+	};
+	
 	override void Drawer()
 	{
 		super.Drawer();
@@ -25,8 +32,12 @@ class BlueBastardSelectionMenu : GenericMenu
 		classpicture = TexMan.CheckForTexture("graphics/PRT_RANDOM.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(classpicture, true, 220, 28, DTA_320x200, true);
 		
+		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(namebox, true, 4, 133, DTA_320x200, true);
+		
 		Font fnt = "BIGFONT";
 		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize("$MNU_CHOOSECLASS"))/2, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize(BlueBastardName[character]))/2, 139, BlueBastardName[character], DTA_320x200, true);
 	}
 	override bool MenuEvent (int mkey, bool fromcontroller)
 	{

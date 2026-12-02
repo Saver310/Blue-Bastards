@@ -45,7 +45,9 @@ MNU_DAMAGE_RED_TINT_DESC = "Tints the screen red instead of green when you get d
 MNU_DAMAGE_RED_TINT_DESC2 = ''"it's confusing and unreadable"'';
 
 PLAYER_SPOT = "Spot";
+PLAYER_ACE = "Ace Deathshead";
 PLAYER_DEATHSHEAD = "Deathshead";
+PLAYER_RANDOM = "Mystery Bastard";
 
 SKILL_BLOODRED = "Bloodred";
 BLOODRED_SURE = "Every weapon is WAY more powerful\n"
