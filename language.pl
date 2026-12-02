@@ -49,8 +49,8 @@ PLAYER_RANDOM = "Tajemniczy Gówniarz";
 
 PLAYER_SPOT_DESC = "Uroczy dinuś, który się wkurwił.";
 PLAYER_SPOT_DESC2 = "Wielkie giwery to jego specjalizacja.";
-PLAYER_ACE_DESC = "Ulubiony barman ćma Polak każdego. ";
-PLAYER_ACE_DESC2 = "Lubi szybkie bronie, z mocnymi wyjątkami";
+PLAYER_ACE_DESC = "Ulubiony barman ćma Polak każdego.";
+PLAYER_ACE_DESC2 = "Lubi szybkie bronie, z mocnymi wyjątkami.";
 PLAYER_RANDOM_DESC = "Czujesz się szczęśliwy?";
 PLAYER_RANDOM_DESC2 = "Idealna postać dla niezdecydowanych.";
 
