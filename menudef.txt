@@ -8,7 +8,7 @@ ListMenu "MainMenuTextOnly"
 {
 	StaticPatch 96, 2, "M_DOOM"
 	Position 97, 72
-	TextItem "$MNU_NEWGAME", "n", "PlayerclassMenu"
+	TextItem "$MNU_NEWGAME", "n", "BlueBastardSelectionMenu"
 	TextItem "$MNU_MODOPTIONS", "b", "ModOptionsMenu"
 	TextItem "$MNU_OPTIONS", "o", "OptionsMenu"
 	TextItem "$MNU_LOADGAME", "l", "LoadGameMenu"

@@ -44,8 +44,23 @@ MNU_DAMAGE_RED_TINT = "Red Tint for Damage";
 MNU_DAMAGE_RED_TINT_DESC = "Tints the screen red instead of green when you get damaged as Ace.";
 MNU_DAMAGE_RED_TINT_DESC2 = ''"it's confusing and unreadable"'';
 
-PLAYER_SPOT = "Spot";
-PLAYER_DEATHSHEAD = "Deathshead";
+PLAYER_SPOT = "Spot the Dino";
+PLAYER_ACE = "Ace Deathshead";
+PLAYER_RANDOM = "Mystery Bastard";
+
+PLAYER_SPOT_DESC = "Kind hearted dino, turned enraged.";
+PLAYER_SPOT_DESC2 = "Big game hunting is the name of the game.";
+PLAYER_ACE_DESC = "Everybody's favorite Polish moth bartender.";
+PLAYER_ACE_DESC2 = "Likes his weapons fast, with some beefy exceptions.";
+PLAYER_RANDOM_DESC = "Do you feel lucky?";
+PLAYER_RANDOM_DESC2 = "The perfect character for the indecisive.";
+
+DESC_HEALTH = "Base Health";
+DESC_SPEED = "Speed";
+DESC_ALCOHOLISM = "Alcoholism";
+DESC_LIVER = "Liver";
+DESC_NO = "No";
+DESC_MAYBE = "Maybe";
 
 SKILL_BLOODRED = "Bloodred";
 BLOODRED_SURE = "Every weapon is WAY more powerful\n"
