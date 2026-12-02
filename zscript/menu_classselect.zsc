@@ -21,12 +21,13 @@ class BlueBastardSelectionMenu : GenericMenu
 		screen.DrawTexture(animated_bg, true, 220, 28, DTA_320x200, true);
 		
 		TextureID classpicture;
-		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_ACE.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_SPOT.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(classpicture, true, 112, 28, DTA_320x200, true);
-		screen.DrawText ("DBIGFONT", Font.CR_SAPPHIRE, 19, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
+		
+		Font fnt = "BIGFONT";
+		screen.DrawText (fnt, Font.CR_SAPPHIRE, 160-fnt.StringWidth(StringTable.Localize("$MNU_CHOOSECLASS"))/2, 7, "$MNU_CHOOSECLASS", DTA_320x200, true);
 	}
 	override bool MenuEvent (int mkey, bool fromcontroller)
 	{
