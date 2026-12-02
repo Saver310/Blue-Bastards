@@ -10,13 +10,10 @@ class BlueBastardSelectionMenu : GenericMenu
 	static const String BlueBastardDesc[] =
 	{
 		"$PLAYER_ACE_DESC",
-		"$PLAYER_SPOT_DESC",
-		"$PLAYER_RANDOM_DESC"
-	};
-	static const String BlueBastardDesc2[] =
-	{
 		"$PLAYER_ACE_DESC2",
+		"$PLAYER_SPOT_DESC",
 		"$PLAYER_SPOT_DESC2",
+		"$PLAYER_RANDOM_DESC",
 		"$PLAYER_RANDOM_DESC2"
 	};
 	static const String BlueBastardStats[] =
@@ -63,8 +60,8 @@ class BlueBastardSelectionMenu : GenericMenu
 		
 		
 		Font fnt_desc = "CHARDESC";
-		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character]))/2, 154, BlueBastardDesc[character], DTA_320x200, true);
-		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc2[character]))/2, 161, BlueBastardDesc2[character], DTA_320x200, true);
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character*2]))/2, 154, BlueBastardDesc[character*2], DTA_320x200, true);
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character*2+1]))/2, 161, BlueBastardDesc[character*2+1], DTA_320x200, true);
 		
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_HEALTH"))/2-114, 174, "$DESC_HEALTH", DTA_320x200, true);
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_SPEED"))/2-38, 174, "$DESC_SPEED", DTA_320x200, true);
