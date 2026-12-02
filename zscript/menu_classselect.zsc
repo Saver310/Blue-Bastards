@@ -54,6 +54,11 @@ class BlueBastardSelectionMenu : GenericMenu
 		Font fnt_desc = "CHARDESC";
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character]))/2, 154, BlueBastardDesc[character], DTA_320x200, true);
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc2[character]))/2, 161, BlueBastardDesc2[character], DTA_320x200, true);
+		
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_HEALTH"))/2-114, 174, "$DESC_HEALTH", DTA_320x200, true);
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_SPEED"))/2-38, 174, "$DESC_SPEED", DTA_320x200, true);
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_ALCOHOLISM"))/2+38, 174, "$DESC_ALCOHOLISM", DTA_320x200, true);
+		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize("$DESC_LIVER"))/2+114, 174, "$DESC_LIVER", DTA_320x200, true);
 	}
 	override bool MenuEvent (int mkey, bool fromcontroller)
 	{

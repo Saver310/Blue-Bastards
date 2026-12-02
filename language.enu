@@ -55,6 +55,11 @@ PLAYER_ACE_DESC2 = "Likes his weapons fast, with some beefy exceptions.";
 PLAYER_RANDOM_DESC = "Do you feel lucky?";
 PLAYER_RANDOM_DESC2 = "The perfect character for the indecisive.";
 
+DESC_HEALTH = "Base Health";
+DESC_SPEED = "Speed";
+DESC_ALCOHOLISM = "Alcoholism";
+DESC_LIVER = "Liver";
+
 SKILL_BLOODRED = "Bloodred";
 BLOODRED_SURE = "Every weapon is WAY more powerful\n"
 "and you take 50% less damage.\n"
