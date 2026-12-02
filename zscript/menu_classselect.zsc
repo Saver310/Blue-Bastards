@@ -1,10 +1,6 @@
 class BlueBastardSelectionMenu : GenericMenu
 {
 	int character;
-	override void Init(Menu parent)
-	{
-		Super.Init(parent);
-	}
 	override void Drawer()
 	{
 		super.Drawer();
