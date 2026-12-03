@@ -172,7 +172,7 @@ ACE_M4 = "Karabin M16A1";
 ACE_MAC10 = "MAC-10";
 ACE_SG550 = "SIG SG 550 SR";
 ACE_M40A1 = "Snajperka M40A1";
-ACE_ROCKET = "Wyrzutnia Rakiet Mark. W4N6";
+ACE_ROCKET = "Wyrzutnia Rakiet Mark. M07H";
 ACE_PLASMA = "Ciężkie Działo Plazmowe";
 ACE_BFG = "BFG-Dziewięć-Ka Plus-Plus";
 

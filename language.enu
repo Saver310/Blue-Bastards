@@ -180,7 +180,7 @@ ACE_M4 = "M16A1 Carbine";
 ACE_MAC10 = "MAC-10";
 ACE_SG550 = "SIG SG 550 SR";
 ACE_M40A1 = "M40A1 Sniper";
-ACE_ROCKET = "Missile Launcher Mark W4N6";
+ACE_ROCKET = "Missile Launcher Mark M07H";
 ACE_PLASMA = "Heavy Plasma Cannon";
 ACE_BFG = "BFG-Nine-Kay Plus-Plus";
 
