@@ -23,12 +23,11 @@ GameInfo
 	BlurAmount = 0.25
 	StatusBarClass = "BlueBastardsStatusBar"
 	AltHudClass = "BlueBastardsAltHud"
-	statscreen_single = "BlueBastards_StatusScreen"
+	StatScreen_Single = "BlueBastards_StatusScreen"
+	MenuBackButton = "M_BACK"
 }
 
-map TITLEMAP lookup "BLUE_BASTARDS"
-{
-}
+map TITLEMAP lookup "BLUE_BASTARDS" {}
 
 clearskills
 skill bloodred
