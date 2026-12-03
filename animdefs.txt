@@ -1,3 +1,12 @@
+texture PRT_ANI1
+oscillate
+pic graphics/PRT_ANI1.png tics 3
+pic graphics/PRT_ANI2.png tics 3
+pic graphics/PRT_ANI3.png tics 3
+pic graphics/PRT_ANI4.png tics 3
+pic graphics/PRT_ANI5.png tics 3
+pic graphics/PRT_ANI6.png tics 3
+
 texture bbt1
 oscillate
 pic 1 tics 3

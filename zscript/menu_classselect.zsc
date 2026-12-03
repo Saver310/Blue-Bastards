@@ -35,8 +35,8 @@ class BlueBastardSelectionMenu : GenericMenu
 	{
 		super.Drawer();
 		
-		TextureID portrait_active = TexMan.CheckForTexture("graphics/portrait_frame_active.png", TexMan.Type_MiscPatch);
-		TextureID portrait = TexMan.CheckForTexture("graphics/portrait_frame.png", TexMan.Type_MiscPatch);
+		TextureID portrait_active = TexMan.CheckForTexture("PRT_ANI1", TexMan.Type_MiscPatch);
+		TextureID portrait = TexMan.CheckForTexture("PRT", TexMan.Type_MiscPatch);
 		screen.DrawTexture(portrait, true, 0, 24, DTA_320x200, true);
 		screen.DrawTexture(portrait, true, 108, 24, DTA_320x200, true);
 		screen.DrawTexture(portrait, true, 216, 24, DTA_320x200, true);
