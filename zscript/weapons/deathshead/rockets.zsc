@@ -23,12 +23,12 @@ class DeathsheadRocketLauncher : BlueBastardWeapon
 		TNT1 A 1 A_Raise(24);
 		Wait;
 	Deselect:
-		ADRK JIHGF 2;
+		ADRK UTTSRRQPPOONN 1;
 		TNT1 A 1 A_Lower(24);
 		Wait;
 	Ready:
-		ADRK F 2 A_StartSound("weapons/rocket/load");
-		ADRK GHIJA 2;
+		ADRK N 1 A_StartSound("weapons/rocket/load");
+		ADRK NOOPPQRRSTTU 1;
 	RealReady:
 		ADRK A 1 A_WeaponReady;
 		Loop;
@@ -50,8 +50,8 @@ class DeathsheadRocketLauncher : BlueBastardWeapon
 			A_WeaponOffset(2.0, 2.0, WOF_ADD|WOF_INTERPOLATE);
 			A_SetPitch(self.pitch + 1, SPF_INTERPOLATE);
 		}
-		ADRK A 0 A_StartSound("weapons/rocket/load", CHAN_AUTO, CHANF_DEFAULT, 0.5);
-		ADRK AA 2 Bright 
+		ADRK F 0 A_StartSound("weapons/rocket/load", CHAN_AUTO, CHANF_DEFAULT, 0.5);
+		ADRK FG 2 Bright 
 		{
 			A_WeaponOffset(-2.0, -2.0, WOF_ADD|WOF_INTERPOLATE);
 			A_SetPitch(self.pitch + 1, SPF_INTERPOLATE);
@@ -79,24 +79,24 @@ class DeathsheadRocketLauncher : BlueBastardWeapon
 			A_WeaponOffset(2.0, 2.0, WOF_ADD|WOF_INTERPOLATE);
 			A_SetPitch(self.pitch + 1, SPF_INTERPOLATE);
 		}
-		ADRK A 0 A_StartSound("weapons/rocket/load", CHAN_AUTO, CHANF_DEFAULT, 0.5);
-		ADRK AA 2 Bright 
+		ADRK F 0 A_StartSound("weapons/rocket/load", CHAN_AUTO, CHANF_DEFAULT, 0.5);
+		ADRK FG 2 Bright 
 		{
 			A_WeaponOffset(-2.0, -2.0, WOF_ADD|WOF_INTERPOLATE);
 			A_SetPitch(self.pitch + 1, SPF_INTERPOLATE);
 		}
 		ADRK AA 2 Bright A_WeaponOffset(-8.0, -8.0, WOF_ADD|WOF_INTERPOLATE);
-		ADRK A 1
+		ADRK H 1
 		{
 			A_StartSound("weapons/rocketshotty/cock", CHAN_AUTO);
-			A_WeaponOffset(2.0, 4.0, WOF_ADD|WOF_INTERPOLATE);
+			A_WeaponOffset(-2.0, 2.0, WOF_ADD|WOF_INTERPOLATE);
 			A_SetPitch(self.pitch + 2, SPF_INTERPOLATE);
 		}
-		ADRK A 1 A_WeaponOffset(6.0, 12.0, WOF_ADD|WOF_INTERPOLATE);
-		ADRK A 1 A_WeaponOffset(2.0, 4.0, WOF_ADD|WOF_INTERPOLATE);
-		ADRK AAAA 1 
+		ADRK I 1 A_WeaponOffset(-6.0, 6.0, WOF_ADD|WOF_INTERPOLATE);
+		ADRK J 1 A_WeaponOffset(-2.0, 2.0, WOF_ADD|WOF_INTERPOLATE);
+		ADRK KLMA 1 
 		{
-			A_WeaponOffset(-2.0, -4.0, WOF_ADD|WOF_INTERPOLATE);
+			A_WeaponOffset(2.0, -2.0, WOF_ADD|WOF_INTERPOLATE);
 			A_SetPitch(self.pitch - 0.5, SPF_INTERPOLATE);
 		}
 		ADRK A 4 A_WeaponOffset(0.0, 32.0, WOF_INTERPOLATE);
