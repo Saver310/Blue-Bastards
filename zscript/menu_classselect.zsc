@@ -1,6 +1,7 @@
 class BlueBastardSelectionMenu : GenericMenu
 {
 	int character;
+	DynamicValueInterpolator scroll;
 	static const String BlueBastardName[] =
 	{
 		"$PLAYER_ACE",
@@ -31,33 +32,78 @@ class BlueBastardSelectionMenu : GenericMenu
 		"???%",
 		"???"
 	};
+	static const String BlueBastardPlayerPreview[] =
+	{
+		"sprites/player/deathshead/idle/MOFIA",
+		"sprites/player/spot/SPOTB"
+	};
+	
+	int whatareyalookingat;
+	int crippledforlife;
+	string seeyouinbunnyhell;
+	bool eatmybullets[2];
+	override void Init(Menu parent)
+	{
+		Super.Init(parent);
+		scroll = DynamicValueInterpolator.Create(0, 0.5, 1, 24);
+		whatareyalookingat = 0;
+		crippledforlife = 1;
+		eatmybullets[0] = false;
+		eatmybullets[1] = false;
+	}
+	override void Ticker()
+	{
+		Super.Ticker();
+		scroll.Update(character*-108);
+		whatareyalookingat++;
+		if (whatareyalookingat > 4) {
+			seeyouinbunnyhell = BlueBastardPlayerPreview[crippledforlife%2];
+			if (whatareyalookingat > 8) {
+				if (crippledforlife == 8) crippledforlife = 1;
+				else crippledforlife++;
+				whatareyalookingat = 0;
+			}
+		}
+	}
+	
 	override void Drawer()
 	{
 		super.Drawer();
 		
 		TextureID portrait_active = TexMan.CheckForTexture("PRT_ANI1", TexMan.Type_MiscPatch);
 		TextureID portrait = TexMan.CheckForTexture("PRT", TexMan.Type_MiscPatch);
-		screen.DrawTexture(portrait, true, 0, 24, DTA_320x200, true);
-		screen.DrawTexture(portrait, true, 108, 24, DTA_320x200, true);
-		screen.DrawTexture(portrait, true, 216, 24, DTA_320x200, true);
-		screen.DrawTexture(portrait_active, true, character*108, 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 0+scroll.GetValue(), 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 108+scroll.GetValue(), 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 216+scroll.GetValue(), 24, DTA_320x200, true);
+		screen.DrawTexture(portrait_active, true, character*108+scroll.GetValue(), 24, DTA_320x200, true);
 		
 		TextureID animated_bg = TexMan.CheckForTexture("PRT_BG00", TexMan.Type_MiscPatch);
-		screen.DrawTexture(animated_bg, true, 4, 28, DTA_320x200, true);
-		screen.DrawTexture(animated_bg, true, 112, 28, DTA_320x200, true);
-		screen.DrawTexture(animated_bg, true, 220, 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 4+scroll.GetValue(), 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 112+scroll.GetValue(), 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 220+scroll.GetValue(), 28, DTA_320x200, true);
 		
 		TextureID classpicture;
 		classpicture = TexMan.CheckForTexture("graphics/PRT_ACE.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
+		screen.DrawTexture(classpicture, true, 4+scroll.GetValue(), 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_SPOT.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(classpicture, true, 112, 28, DTA_320x200, true);
+		screen.DrawTexture(classpicture, true, 112+scroll.GetValue(), 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_RANDOM.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(classpicture, true, 220, 28, DTA_320x200, true);
+		screen.DrawTexture(classpicture, true, 220+scroll.GetValue(), 28, DTA_320x200, true);
 		
-		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(namebox, true, 4, 130, DTA_320x200, true);
+		TextureID decorative_stuff = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 4, 130, DTA_320x200, true);
 		
+		decorative_stuff = TexMan.CheckForTexture("graphics/m_back.png", TexMan.Type_MiscPatch);
+		if (eatmybullets[0]) screen.DrawTexture(decorative_stuff, true, 9, 134, DTA_320x200, true, DTA_FlipX, false, DTA_Color, 0xFFC0C0C0);
+		else screen.DrawTexture(decorative_stuff, true, 9, 134, DTA_320x200, true, DTA_FlipX, false);
+		if (eatmybullets[1]) screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true, DTA_Color, 0xFFC0C0C0);
+		else screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
+		
+		decorative_stuff = TexMan.CheckForTexture("graphics/characterpreviewscreen.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 172, 32, DTA_320x200, true);
+		if (character==2) decorative_stuff = TexMan.CheckForTexture(seeyouinbunnyhell..crippledforlife..".png", TexMan.Type_MiscPatch);
+		else decorative_stuff = TexMan.CheckForTexture(BlueBastardPlayerPreview[character]..crippledforlife..".png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 172+68, 32+74, DTA_320x200, true);
 		
 		Font fnt_desc = "CHARDESC";
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character*2]))/2, 154, BlueBastardDesc[character*2], DTA_320x200, true);
@@ -90,23 +136,15 @@ class BlueBastardSelectionMenu : GenericMenu
 				return true;
 				
 			case MKEY_Left:
-				if (character > 0) {
-					character--;
-					MenuSound("menu/cursor");
-				}
-				else {
-					MenuSound("menu/invalid");
-				}
+				if (character > 0) character--;
+				else character = 2;
+				MenuSound("menu/cursor");
 				return true;
 
 			case MKEY_Right:
-				if (character < 2) {
-					character++;
-					MenuSound("menu/cursor");
-				}
-				else {
-					MenuSound("menu/invalid");
-				}
+				if (character < 2) character++;
+				else character = 0;
+				MenuSound("menu/cursor");
 				return true;
 
 			case MKEY_Enter:
@@ -129,19 +167,10 @@ class BlueBastardSelectionMenu : GenericMenu
 		[start, size] = Screen.VirtualToRealCoords((0, 0), (320, 200), (320, 200));
 		adjustedMPos = (x,y) - start;
 		virtualMPos = (adjustedMPos.x * 320 / size.x, adjustedMPos.y * 200 / size.y);
-		
-		Vector2 portrait_size = (104, 104);
-		
-		for ( int i = 0; i < 3; i++ )
-		{
-			if ( virtualMPos.x > i*108 && virtualMPos.x < i*108 + portrait_size.x
-				&& virtualMPos.y > 24 && virtualMPos.y < 24 + portrait_size.y )
-			{
-				if (character != i) MenuSound("menu/cursor");
-				character = i;
-				break;
-			}
-		}
+		eatmybullets[0] = ( virtualMPos.x > 9 && virtualMPos.x < 9 + 16
+		&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 );
+		eatmybullets[1] = ( virtualMPos.x > 295 && virtualMPos.x < 295 + 16
+		&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 );
 		
 		return Super.MouseEvent(type, x, y);
 	}
@@ -150,10 +179,27 @@ class BlueBastardSelectionMenu : GenericMenu
 	{
 		if (ev.type == UIEvent.Type_LButtonDown)
 		{
-			MenuSound("menu/choose");
-			if (character == 2) SetMenu("EpisodeMenu", -1);
-			else SetMenu("EpisodeMenu", character);
-			return true;
+			Vector2 portrait_size = (104, 104);
+			
+			for ( int i = 0; i < 3; i++ )
+			{
+				if ( virtualMPos.x > i*108+scroll.GetValue() && virtualMPos.x < i*108+portrait_size.x+scroll.GetValue()
+					&& virtualMPos.y > 24 && virtualMPos.y < 24 + portrait_size.y )
+				{
+					if (character != i) {
+						MenuSound("menu/cursor");
+						character = i;
+					}
+					else MenuEvent(MKEY_Enter,false);
+					break;
+				}
+			}
+			if ( virtualMPos.x > 9 && virtualMPos.x < 9 + 16
+				&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 )
+			MenuEvent(MKEY_Left,false);
+			else if ( virtualMPos.x > 295 && virtualMPos.x < 295 + 16
+				&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 )
+			MenuEvent(MKEY_Right,false);
 		}
 		return Super.OnUIEvent(ev); 
 	}
