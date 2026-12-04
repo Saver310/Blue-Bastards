@@ -185,14 +185,10 @@ class BlueBastardSelectionMenu : GenericMenu
 			}
 			if ( virtualMPos.x > 9 && virtualMPos.x < 9 + 16
 				&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 )
-			{
-				MenuEvent(MKEY_Left,false);
-			}
+			MenuEvent(MKEY_Left,false);
 			else if ( virtualMPos.x > 295 && virtualMPos.x < 295 + 16
 				&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 )
-			{
-				MenuEvent(MKEY_Right,false);
-			}
+			MenuEvent(MKEY_Right,false);
 		}
 		return Super.OnUIEvent(ev); 
 	}
