@@ -100,10 +100,10 @@ class BlueBastardSelectionMenu : GenericMenu
 		else screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
 		
 		decorative_stuff = TexMan.CheckForTexture("graphics/characterpreviewscreen.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(decorative_stuff, true, 172, 32, DTA_320x200, true);
+		screen.DrawTexture(decorative_stuff, true, 192, 32, DTA_320x200, true);
 		if (character==2) decorative_stuff = TexMan.CheckForTexture(seeyouinbunnyhell..crippledforlife..".png", TexMan.Type_MiscPatch);
 		else decorative_stuff = TexMan.CheckForTexture(BlueBastardPlayerPreview[character]..crippledforlife..".png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(decorative_stuff, true, 172+68, 32+74, DTA_320x200, true);
+		screen.DrawTexture(decorative_stuff, true, 192+68, 32+74, DTA_320x200, true);
 		
 		Font fnt_desc = "CHARDESC";
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character*2]))/2, 154, BlueBastardDesc[character*2], DTA_320x200, true);
