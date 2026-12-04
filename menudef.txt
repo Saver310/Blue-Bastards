@@ -1,7 +1,7 @@
 DefaultListMenu
 {
 	Font "DBIGFONT", "Sapphire", "LightBlue"
-	Selector "M_SKULL1", -24, -4
+	Selector "M_SKULL1", -26, -4
 }
 
 ListMenu "MainMenuTextOnly"

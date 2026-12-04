@@ -1,3 +1,10 @@
+texture optional M_SKULL1
+pic M_SKULL1 tics 3
+pic M_SKULL2 tics 3
+pic M_SKULL3 tics 3
+pic M_SKULL4 tics 3
+pic M_SKULL2 tics 3
+
 texture PRT_ANI1
 oscillate
 pic graphics/PRT_ANI1.png tics 3
