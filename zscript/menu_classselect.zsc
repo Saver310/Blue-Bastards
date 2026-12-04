@@ -1,6 +1,7 @@
 class BlueBastardSelectionMenu : GenericMenu
 {
 	int character;
+	DynamicValueInterpolator scroll;
 	static const String BlueBastardName[] =
 	{
 		"$PLAYER_ACE",
@@ -31,29 +32,40 @@ class BlueBastardSelectionMenu : GenericMenu
 		"???%",
 		"???"
 	};
+	
+	override void Init(Menu parent)
+	{
+		Super.Init(parent);
+		scroll = DynamicValueInterpolator.Create(0, 0.5, 1, 24);
+	}
+	override void Ticker()
+	{
+		Super.Ticker();
+		scroll.Update(character*-108);
+	}
 	override void Drawer()
 	{
 		super.Drawer();
 		
 		TextureID portrait_active = TexMan.CheckForTexture("PRT_ANI1", TexMan.Type_MiscPatch);
 		TextureID portrait = TexMan.CheckForTexture("PRT", TexMan.Type_MiscPatch);
-		screen.DrawTexture(portrait, true, 0, 24, DTA_320x200, true);
-		screen.DrawTexture(portrait, true, 108, 24, DTA_320x200, true);
-		screen.DrawTexture(portrait, true, 216, 24, DTA_320x200, true);
-		screen.DrawTexture(portrait_active, true, character*108, 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 0+scroll.GetValue(), 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 108+scroll.GetValue(), 24, DTA_320x200, true);
+		screen.DrawTexture(portrait, true, 216+scroll.GetValue(), 24, DTA_320x200, true);
+		screen.DrawTexture(portrait_active, true, character*108+scroll.GetValue(), 24, DTA_320x200, true);
 		
 		TextureID animated_bg = TexMan.CheckForTexture("PRT_BG00", TexMan.Type_MiscPatch);
-		screen.DrawTexture(animated_bg, true, 4, 28, DTA_320x200, true);
-		screen.DrawTexture(animated_bg, true, 112, 28, DTA_320x200, true);
-		screen.DrawTexture(animated_bg, true, 220, 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 4+scroll.GetValue(), 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 112+scroll.GetValue(), 28, DTA_320x200, true);
+		screen.DrawTexture(animated_bg, true, 220+scroll.GetValue(), 28, DTA_320x200, true);
 		
 		TextureID classpicture;
 		classpicture = TexMan.CheckForTexture("graphics/PRT_ACE.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(classpicture, true, 4, 28, DTA_320x200, true);
+		screen.DrawTexture(classpicture, true, 4+scroll.GetValue(), 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_SPOT.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(classpicture, true, 112, 28, DTA_320x200, true);
+		screen.DrawTexture(classpicture, true, 112+scroll.GetValue(), 28, DTA_320x200, true);
 		classpicture = TexMan.CheckForTexture("graphics/PRT_RANDOM.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(classpicture, true, 220, 28, DTA_320x200, true);
+		screen.DrawTexture(classpicture, true, 220+scroll.GetValue(), 28, DTA_320x200, true);
 		
 		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(namebox, true, 4, 130, DTA_320x200, true);
