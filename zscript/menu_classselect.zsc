@@ -70,6 +70,10 @@ class BlueBastardSelectionMenu : GenericMenu
 		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(namebox, true, 4, 130, DTA_320x200, true);
 		
+		TextureID backbutton = TexMan.CheckForTexture("graphics/m_back.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(backbutton, true, 9, 134, DTA_320x200, true, DTA_FlipX, false);
+		screen.DrawTexture(backbutton, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
+		
 		
 		Font fnt_desc = "CHARDESC";
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character*2]))/2, 154, BlueBastardDesc[character*2], DTA_320x200, true);
@@ -104,21 +108,21 @@ class BlueBastardSelectionMenu : GenericMenu
 			case MKEY_Left:
 				if (character > 0) {
 					character--;
-					MenuSound("menu/cursor");
 				}
 				else {
-					MenuSound("menu/invalid");
+					character = 2;
 				}
+				MenuSound("menu/cursor");
 				return true;
 
 			case MKEY_Right:
 				if (character < 2) {
 					character++;
-					MenuSound("menu/cursor");
 				}
 				else {
-					MenuSound("menu/invalid");
+					character = 0;
 				}
+				MenuSound("menu/cursor");
 				return true;
 
 			case MKEY_Enter:
@@ -141,20 +145,6 @@ class BlueBastardSelectionMenu : GenericMenu
 		[start, size] = Screen.VirtualToRealCoords((0, 0), (320, 200), (320, 200));
 		adjustedMPos = (x,y) - start;
 		virtualMPos = (adjustedMPos.x * 320 / size.x, adjustedMPos.y * 200 / size.y);
-		
-		Vector2 portrait_size = (104, 104);
-		
-		for ( int i = 0; i < 3; i++ )
-		{
-			if ( virtualMPos.x > i*108 && virtualMPos.x < i*108 + portrait_size.x
-				&& virtualMPos.y > 24 && virtualMPos.y < 24 + portrait_size.y )
-			{
-				if (character != i) MenuSound("menu/cursor");
-				character = i;
-				break;
-			}
-		}
-		
 		return Super.MouseEvent(type, x, y);
 	}
 	
@@ -162,10 +152,31 @@ class BlueBastardSelectionMenu : GenericMenu
 	{
 		if (ev.type == UIEvent.Type_LButtonDown)
 		{
-			MenuSound("menu/choose");
-			if (character == 2) SetMenu("EpisodeMenu", -1);
-			else SetMenu("EpisodeMenu", character);
-			return true;
+			Vector2 portrait_size = (104, 104);
+			
+			for ( int i = 0; i < 3; i++ )
+			{
+				if ( virtualMPos.x > i*108+scroll.GetValue() && virtualMPos.x < i*108+portrait_size.x+scroll.GetValue()
+					&& virtualMPos.y > 24 && virtualMPos.y < 24 + portrait_size.y )
+				{
+					if (character != i) {
+						MenuSound("menu/cursor");
+						character = i;
+					}
+					else MenuEvent(MKEY_Enter,false);
+					break;
+				}
+			}
+			if ( virtualMPos.x > 9 && virtualMPos.x < 9 + 16
+				&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 )
+			{
+				MenuEvent(MKEY_Left,false);
+			}
+			else if ( virtualMPos.x > 295 && virtualMPos.x < 295 + 16
+				&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 )
+			{
+				MenuEvent(MKEY_Right,false);
+			}
 		}
 		return Super.OnUIEvent(ev); 
 	}
