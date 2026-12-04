@@ -32,16 +32,35 @@ class BlueBastardSelectionMenu : GenericMenu
 		"???%",
 		"???"
 	};
+	static const String BlueBastardPlayerPreview[] =
+	{
+		"sprites/player/deathshead/idle/MOFIA",
+		"sprites/player/spot/SPOTB"
+	};
 	
+	int whatareyalookingat;
+	int crippledforlife;
+	string seeyouinbunnyhell;
 	override void Init(Menu parent)
 	{
 		Super.Init(parent);
 		scroll = DynamicValueInterpolator.Create(0, 0.5, 1, 24);
+		whatareyalookingat = 0;
+		crippledforlife = 1;
 	}
 	override void Ticker()
 	{
 		Super.Ticker();
 		scroll.Update(character*-108);
+		whatareyalookingat++;
+		if (whatareyalookingat > 4) {
+			seeyouinbunnyhell = BlueBastardPlayerPreview[crippledforlife%2];
+			if (whatareyalookingat > 8) {
+				if (crippledforlife == 8) crippledforlife = 1;
+				else crippledforlife++;
+				whatareyalookingat = 0;
+			}
+		}
 	}
 	override void Drawer()
 	{
@@ -67,13 +86,18 @@ class BlueBastardSelectionMenu : GenericMenu
 		classpicture = TexMan.CheckForTexture("graphics/PRT_RANDOM.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(classpicture, true, 220+scroll.GetValue(), 28, DTA_320x200, true);
 		
-		TextureID namebox = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(namebox, true, 4, 130, DTA_320x200, true);
+		TextureID decorative_stuff = TexMan.CheckForTexture("graphics/namebox.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 4, 130, DTA_320x200, true);
 		
-		TextureID backbutton = TexMan.CheckForTexture("graphics/m_back.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(backbutton, true, 9, 134, DTA_320x200, true, DTA_FlipX, false);
-		screen.DrawTexture(backbutton, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
+		decorative_stuff = TexMan.CheckForTexture("graphics/m_back.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 9, 134, DTA_320x200, true, DTA_FlipX, false);
+		screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
 		
+		decorative_stuff = TexMan.CheckForTexture("graphics/characterpreviewscreen.png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 172, 32, DTA_320x200, true);
+		if (character==2) decorative_stuff = TexMan.CheckForTexture(seeyouinbunnyhell..crippledforlife..".png", TexMan.Type_MiscPatch);
+		else decorative_stuff = TexMan.CheckForTexture(BlueBastardPlayerPreview[character]..crippledforlife..".png", TexMan.Type_MiscPatch);
+		screen.DrawTexture(decorative_stuff, true, 172+68, 32+74, DTA_320x200, true);
 		
 		Font fnt_desc = "CHARDESC";
 		screen.DrawText (fnt_desc, Font.CR_SAPPHIRE, 160-fnt_desc.StringWidth(StringTable.Localize(BlueBastardDesc[character*2]))/2, 154, BlueBastardDesc[character*2], DTA_320x200, true);
@@ -106,22 +130,14 @@ class BlueBastardSelectionMenu : GenericMenu
 				return true;
 				
 			case MKEY_Left:
-				if (character > 0) {
-					character--;
-				}
-				else {
-					character = 2;
-				}
+				if (character > 0) character--;
+				else character = 2;
 				MenuSound("menu/cursor");
 				return true;
 
 			case MKEY_Right:
-				if (character < 2) {
-					character++;
-				}
-				else {
-					character = 0;
-				}
+				if (character < 2) character++;
+				else character = 0;
 				MenuSound("menu/cursor");
 				return true;
 
