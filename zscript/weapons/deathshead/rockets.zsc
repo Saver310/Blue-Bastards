@@ -109,8 +109,8 @@ class DeathsheadRocket : Rocket
 {
 	Default
 	{
-		Speed 35;
-		Damage 30;
+		Speed 40;
+		Damage 32;
 		SeeSound "weapons/rocket";
 	}
 	States
@@ -119,13 +119,9 @@ class DeathsheadRocket : Rocket
 		MISL A 1 Bright;
 		Loop;
 	Death:
-		MISL B 8 Bright A_Explode;
+		MISL B 8 Bright A_Explode(48,96);
 		MISL C 6 Bright;
 		MISL D 4 Bright;
-		Stop;
-	BrainExplode:
-		MISL BC 10 Bright;
-		MISL D 10 A_BrainExplode;
 		Stop;
 	}
 }
