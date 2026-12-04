@@ -41,12 +41,15 @@ class BlueBastardSelectionMenu : GenericMenu
 	int whatareyalookingat;
 	int crippledforlife;
 	string seeyouinbunnyhell;
+	bool eatmybullets[2];
 	override void Init(Menu parent)
 	{
 		Super.Init(parent);
 		scroll = DynamicValueInterpolator.Create(0, 0.5, 1, 24);
 		whatareyalookingat = 0;
 		crippledforlife = 1;
+		eatmybullets[0] = false;
+		eatmybullets[1] = false;
 	}
 	override void Ticker()
 	{
@@ -62,6 +65,7 @@ class BlueBastardSelectionMenu : GenericMenu
 			}
 		}
 	}
+	
 	override void Drawer()
 	{
 		super.Drawer();
@@ -90,8 +94,10 @@ class BlueBastardSelectionMenu : GenericMenu
 		screen.DrawTexture(decorative_stuff, true, 4, 130, DTA_320x200, true);
 		
 		decorative_stuff = TexMan.CheckForTexture("graphics/m_back.png", TexMan.Type_MiscPatch);
-		screen.DrawTexture(decorative_stuff, true, 9, 134, DTA_320x200, true, DTA_FlipX, false);
-		screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
+		if (eatmybullets[0]) screen.DrawTexture(decorative_stuff, true, 9, 134, DTA_320x200, true, DTA_FlipX, false, DTA_Color, 0xFFC0C0C0);
+		else screen.DrawTexture(decorative_stuff, true, 9, 134, DTA_320x200, true, DTA_FlipX, false);
+		if (eatmybullets[1]) screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true, DTA_Color, 0xFFC0C0C0);
+		else screen.DrawTexture(decorative_stuff, true, 295, 134, DTA_320x200, true, DTA_FlipX, true);
 		
 		decorative_stuff = TexMan.CheckForTexture("graphics/characterpreviewscreen.png", TexMan.Type_MiscPatch);
 		screen.DrawTexture(decorative_stuff, true, 172, 32, DTA_320x200, true);
@@ -161,6 +167,11 @@ class BlueBastardSelectionMenu : GenericMenu
 		[start, size] = Screen.VirtualToRealCoords((0, 0), (320, 200), (320, 200));
 		adjustedMPos = (x,y) - start;
 		virtualMPos = (adjustedMPos.x * 320 / size.x, adjustedMPos.y * 200 / size.y);
+		eatmybullets[0] = ( virtualMPos.x > 9 && virtualMPos.x < 9 + 16
+		&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 );
+		eatmybullets[1] = ( virtualMPos.x > 295 && virtualMPos.x < 295 + 16
+		&& virtualMPos.y > 134 && virtualMPos.y < 134 + 13 );
+		
 		return Super.MouseEvent(type, x, y);
 	}
 	
