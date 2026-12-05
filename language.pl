@@ -78,6 +78,20 @@ DARK_BLUE_SURE = "Będziesz żałował wyboru tego koloru.\n"
 "\n"
 "Czy jesteś pewien?\n";
 
+SKILL_ACE_BLOODRED = "Pasażer";
+SKILL_ACE_BABY = "Woźny";
+SKILL_ACE_EASY = "Botanik";
+SKILL_ACE_NORMAL = "Barman";
+SKILL_ACE_HARD = "Kierownik Personelu";
+SKILL_ACE_NIGHTMARE = "Kapitan";
+
+SKILL_SPOT_BLOODRED = "Jaszczurka";
+SKILL_SPOT_BABY = "Smoczek";
+SKILL_SPOT_EASY = "Wiwerna";
+SKILL_SPOT_NORMAL = "Dinozaur";
+SKILL_SPOT_HARD = "Smok";
+SKILL_SPOT_NIGHTMARE = "Godzilla";
+
 // Fabuła
 LORE_CHARACTERS = "Niebiescy Gówniarze";
 LORE_ACE = "As Trupiogłowy, Barman Ćma";
