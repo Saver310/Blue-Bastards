@@ -34,6 +34,8 @@ skill bloodred
 {
 	SpawnFilter = Hard
 	Name = "$SKILL_BLOODRED"
+	PlayerClassName = "$PLAYER_ACE", "$SKILL_ACE_BLOODRED"
+	PlayerClassName = "$PLAYER_SPOT", "$SKILL_SPOT_BLOODRED"
 	MustConfirm = "$BLOODRED_SURE"
 	DamageFactor = 0.5
 	MonsterHealth = 0.5
@@ -49,6 +51,8 @@ skill baby
 	EasyBossBrain
 	SpawnFilter = Baby
 	Name = "$SKILL_BEIGE"
+	PlayerClassName = "$PLAYER_ACE", "$SKILL_ACE_BABY"
+	PlayerClassName = "$PLAYER_SPOT", "$SKILL_SPOT_BABY"
 	TextColor = "BB_Beige"
 }
 
@@ -57,6 +61,8 @@ skill easy
 	EasyBossBrain
 	SpawnFilter = Easy
 	Name = "$SKILL_PURPLE"
+	PlayerClassName = "$PLAYER_ACE", "$SKILL_ACE_EASY"
+	PlayerClassName = "$PLAYER_SPOT", "$SKILL_SPOT_EASY"
 	TextColor = "BB_Purple"
 }
 
@@ -64,6 +70,8 @@ skill normal
 {
 	SpawnFilter = Normal
 	Name = "$SKILL_LIGHT_BLUE"
+	PlayerClassName = "$PLAYER_ACE", "$SKILL_ACE_NORMAL"
+	PlayerClassName = "$PLAYER_SPOT", "$SKILL_SPOT_NORMAL"
 	DefaultSkill
 	TextColor = "BB_LightBlue"
 }
@@ -72,6 +80,8 @@ skill hard
 {
 	SpawnFilter = Hard
 	Name = "$SKILL_BLUE"
+	PlayerClassName = "$PLAYER_ACE", "$SKILL_ACE_HARD"
+	PlayerClassName = "$PLAYER_SPOT", "$SKILL_SPOT_HARD"
 	TextColor = "BB_Blue"
 }
 
@@ -84,6 +94,8 @@ skill nightmare
 	RespawnTime = 12
 	SpawnFilter = Nightmare
 	Name = "$SKILL_DARK_BLUE"
+	PlayerClassName = "$PLAYER_ACE", "$SKILL_ACE_NIGHTMARE"
+	PlayerClassName = "$PLAYER_SPOT", "$SKILL_SPOT_NIGHTMARE"
 	MustConfirm = "$DARK_BLUE_SURE"
 	TextColor = "BB_DarkBlue"
 }

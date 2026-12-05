@@ -79,6 +79,20 @@ DARK_BLUE_SURE = "You're going to regret picking this color.\n"
 "\n"
 "Are you sureeeee you want to do this?\n";
 
+SKILL_ACE_BLOODRED = "Tider";
+SKILL_ACE_BABY = "Janitor";
+SKILL_ACE_EASY = "Botanist";
+SKILL_ACE_NORMAL = "Bartender";
+SKILL_ACE_HARD = "Head of Personnel";
+SKILL_ACE_NIGHTMARE = "Captain";
+
+SKILL_SPOT_BLOODRED = "Lizard";
+SKILL_SPOT_BABY = "Drake";
+SKILL_SPOT_EASY = "Wyvern";
+SKILL_SPOT_NORMAL = "Dinosaur";
+SKILL_SPOT_HARD = "Dragon";
+SKILL_SPOT_NIGHTMARE = "Godzilla";
+
 // Lore Menu
 LORE_CHARACTERS = "The Blue Bastards";
 LORE_ACE = "Ace Deathshead the Moth Bartender";
