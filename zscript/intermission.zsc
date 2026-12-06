@@ -3,7 +3,7 @@ class BlueBastards_StatusScreen : DoomStatusScreen
 	void draw_the_doods(void)
 	{
 		TextureID animated_bg = TexMan.CheckForTexture("bbt1", TexMan.Type_MiscPatch);
-		if (SystemTime.Format("%m",SystemTime.Now())=="12") animated_bg = TexMan.CheckForTexture("bbtsnow1", TexMan.Type_MiscPatch);
+		if (SystemTime.Format("%m",SystemTime.Now())=="12" && bb_festive) animated_bg = TexMan.CheckForTexture("bbtsnow1", TexMan.Type_MiscPatch);
 		Vector2 texture_size = TexMan.GetScaledSize(animated_bg);
 		Screen.DrawTexture(animated_bg, true, -64 + (-32 * 6) - 10,0, DTA_Bottom320x200, True);
 	}

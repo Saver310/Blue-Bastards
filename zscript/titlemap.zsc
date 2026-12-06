@@ -2,7 +2,7 @@ class IsItFuckingChristmas ui
 {
     static bool WellIsItThen ()
     {
-        if(SystemTime.Format("%m",SystemTime.Now())=="12") return true;
+        if(SystemTime.Format("%m",SystemTime.Now())=="12" && bb_festive) return true;
 		else return false;
     }
 }

@@ -41,6 +41,9 @@ MNU_DISPLAY_ALTFIRE_DESC = "Pokazuje na HUDzie czy twoja broń ma dostępny alte
 MNU_PISTOLS_AKIMBO_ALT = "Alternatywne Zachowanie Podwójnych Broni";
 MNU_PISTOLS_AKIMBO_ALT_DESC = "Pozwala na korzystanie z klawisza strzału aby strzelać z lewej";
 MNU_PISTOLS_AKIMBO_ALT_DESC2 = "broni i alternatywnego strzału aby strzelać z prawej.";
+MNU_FESTIVE = "Specjalne Wydarzenia";
+MNU_FESTIVE_DESC = "Zezwala na różne wizualne zmiany w ekranie głównym i końcowym";
+MNU_FESTIVE_DESC2 = "podczas różnych dat, takie jak śnieg w grudniu.";
 
 // Menu Wyboru Postaci
 PLAYER_SPOT = "Dinuś Spot";
