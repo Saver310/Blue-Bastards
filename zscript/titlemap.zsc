@@ -1,0 +1,8 @@
+class IsItFuckingChristmas ui
+{
+    static bool WellIsItThen ()
+    {
+        if(SystemTime.Format("%m",SystemTime.Now())=="12") return true;
+		else return false;
+    }
+}
