@@ -51,7 +51,10 @@ class DeathsheadLevelEnter : BlueBastardWeapon
 		TNT1 A 2 A_StartSound("misc/drop", CHAN_AUTO);
 		Goto Fire;
 	Ready4:
-		ADMA ABCDEFGHIJKLMEDCBA 2;
+		ADMA A 1 A_PlaySound("weapons/generic/draw");
+		ADMA BBCDDEFFGHHIJJKLLMNNO 1;
+		ADMA P 2 A_StartSound("moth/squeak", CHAN_AUTO);
+		ADMA QRRSTTUVVWXXY 1;
 		Goto Fire;
 	Ready5:
 		ADSM ABCDE 2;
