@@ -23,6 +23,15 @@ pic 4 tics 3
 pic 5 tics 3
 pic 6 tics 3
 
+texture bbtsnow1
+oscillate
+pic 1 tics 3
+pic 2 tics 3
+pic 3 tics 3
+pic 4 tics 3
+pic 5 tics 3
+pic 6 tics 3
+
 texture FIRESK00
 pic 1 tics 2
 pic 2 tics 2
