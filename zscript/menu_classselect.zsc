@@ -148,6 +148,7 @@ class BlueBastardSelectionMenu : GenericMenu
 				return true;
 
 			case MKEY_Enter:
+				scroll.Reset(character*-108);
 				MenuSound("menu/choose");
 				if (character == 2) SetMenu("EpisodeMenu", -1);
 				else SetMenu("EpisodeMenu", character);
